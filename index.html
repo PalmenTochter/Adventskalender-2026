@@ -10,7 +10,7 @@
 body{
     font-family:Arial,sans-serif;
     text-align:center;
-    color:(white);
+    color:white;
     padding:0px;
     margin:0;
     position:relative;
@@ -123,18 +123,16 @@ body{
 @media (max-width: 800px){
 
     .kalender-wrapper{
-        justify-content:center;
-        overflow:hidden;
-    }
+    width:100%;
+    display:flex;
+    justify-content:center;
+    overflow:auto;
+}
 
     .kalender{
-        transform:scale(0.9);
+        transform:scale(0.55);
         transform-origin:top center;
         margin-top:0;
-    }
-    .kalenderbild{
-        left:0;
-        transform:none;
     }
 }
 

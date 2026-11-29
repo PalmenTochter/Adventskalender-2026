@@ -10,7 +10,7 @@
 body{
     font-family:Arial,sans-serif;
     text-align:center;
-    color:white;
+    color:(white);
     padding:20px;
     margin:0;
     position:relative;
@@ -20,7 +20,7 @@ body{
 .kalender{
     position:relative;
     width:1100px;
-    aspect-ratio:1000px;
+    height:1000px;
     margin:auto;
 }
 
@@ -29,12 +29,29 @@ body{
     top:0;
     left:50%;
     transform:translateX(-50%);
-    width:1500px;
-    height:1400px;
+    width:100%;
+    height:100%;
     object-fit:cover;
     opacity:0.55;
     filter:grayscale(30%);
     z-index:0;
+}
+
+.kalenderTitel{
+    position:absolute;
+    top:170px;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:20;
+
+    color:white;
+    font-size:48px;
+    font-family:bold;
+
+    text-shadow:
+        0 0 10px black,
+        0 0 20px black,
+        0 0 30px black;
 }
 
 .tuerchen{
@@ -57,16 +74,6 @@ body{
     background:#9d0015;
 }
 
-.titel{
-    color:white;
-    font-size:14px;
-    font-weight:bold;
-    text-align:center;
-    width:140px;
-    margin-top:5px;
-    text-shadow:1px 1px 3px black;
-}
-
 .herz{
     position:fixed;
     top:-50px;
@@ -75,6 +82,26 @@ body{
     pointer-events:none;
     animation:fallen linear forwards;
     z-index:999;
+}
+
+.zwischenText{
+    position:absolute;
+    top:170px;
+    left:50%;
+    transform:translateX(-50%);
+
+    z-index:20;
+
+    font-size:42px;
+    font-style:italic;
+    font-weight:normal;
+    font-family:Georgia, serif;
+
+    letter-spacing:1px;
+    color:gold;
+    white-space:nowrap;
+
+    text-shadow:0 0 10px black;
 }
 
 @keyframes fallen{
@@ -95,25 +122,16 @@ body{
 
 @media (max-width: 800px){
 
-    body{
-        overflow-x:auto;
-    }
-
-    body::before{
-        background-size:cover;
-        background-position:center center;
-    }
-
     .kalender{
-        width:1100px;
+        transform:scale(0.35);
+        transform-origin:top center;
     }
-}
 
-.kalender-wrapper{
-    width:100%;
-    display:flex;
-    justify-content:center;
-    overflow:auto;
+    .zwischenText{
+        font-size:28px;
+        top:190px;
+    }
+
 }
 
 </style>
@@ -121,11 +139,13 @@ body{
 </head>
 <body>
 
-<h1>🎄 Mein Adventskalender 🎄</h1>
-
-<div class="kalender-wrapper"></div>
+<div class="kalender-wrapper">
 <div class="kalender">
 <img src="Hintergrund.jpg" class="kalenderbild">
+
+<div class="zwischenText">
+Für den wundertollsten Menschen
+</div>
 
 <button class="tuerchen" style="top:30px; left:40px; width:140px; height:140px; transform:rotate(-4deg);" onclick="oeffneTuerchen(17)">17</button>
 <button class="tuerchen" style="top:20px; left:240px; width:130px; height:130px; transform:rotate(5deg);" onclick="oeffneTuerchen(8)">8</button>
@@ -133,16 +153,16 @@ body{
 <button class="tuerchen" style="top:30px; left:650px; width:140px; height:140px; transform:rotate(4deg);" onclick="oeffneTuerchen(21)">21</button>
 <button class="tuerchen" style="top:25px; left:860px; width:120px; height:120px; transform:rotate(-5deg);" onclick="oeffneTuerchen(11)">11</button>
 <button class="tuerchen" style="top:210px; left:90px; width:130px; height:130px; transform:rotate(6deg);" onclick="oeffneTuerchen(9)">9</button>
-<button class="tuerchen" style="top:190px; left:310px; width:115px; height:115px; transform:rotate(-4deg);" onclick="oeffneTuerchen(16)">16</button>
-<button class="tuerchen" style="top:220px; left:520px; width:130px; height:130px; transform:rotate(3deg);" onclick="oeffneTuerchen(2)">2</button>
-<button class="tuerchen" style="top:200px; left:740px; width:145px; height:145px; transform:rotate(-6deg);" onclick="oeffneTuerchen(6)">6</button>
+<button class="tuerchen" style="top:230px; left:310px; width:115px; height:115px; transform:rotate(-4deg);" onclick="oeffneTuerchen(16)">16</button>
+<button class="tuerchen" style="top:240px; left:520px; width:130px; height:130px; transform:rotate(3deg);" onclick="oeffneTuerchen(2)">2</button>
+<button class="tuerchen" style="top:250px; left:720px; width:145px; height:145px; transform:rotate(-6deg);" onclick="oeffneTuerchen(6)">6</button>
 <button class="tuerchen" style="top:230px; left:930px; width:120px; height:120px; transform:rotate(5deg);" onclick="oeffneTuerchen(12)">12</button>
 <button class="tuerchen" style="top:390px; left:40px; width:120px; height:120px; transform:rotate(-5deg);" onclick="oeffneTuerchen(3)">3</button>
 <button class="tuerchen" style="top:410px; left:250px; width:130px; height:130px; transform:rotate(4deg);" onclick="oeffneTuerchen(10)">10</button>
-<button class="tuerchen" style="top:380px; left:470px; width:150px; height:150px; transform:rotate(-3deg);" onclick="oeffneTuerchen(24)">24</button>
-<button class="tuerchen" style="top:420px; left:670px; width:130px; height:130px; transform:rotate(6deg);" onclick="oeffneTuerchen(19)">19</button>
+<button class="tuerchen" style="top:400px; left:470px; width:150px; height:150px; transform:rotate(-3deg);" onclick="oeffneTuerchen(24)">24</button>
+<button class="tuerchen" style="top:430px; left:690px; width:130px; height:130px; transform:rotate(6deg);" onclick="oeffneTuerchen(19)">19</button>
 <button class="tuerchen" style="top:390px; left:890px; width:120px; height:120px; transform:rotate(-4deg);" onclick="oeffneTuerchen(15)">15</button>
-<button class="tuerchen" style="top:600px; left:100px; width:140px; height:140px; transform:rotate(5deg);" onclick="oeffneTuerchen(7)">7</button>
+<button class="tuerchen" style="top:630px; left:80px; width:140px; height:140px; transform:rotate(5deg);" onclick="oeffneTuerchen(7)">7</button>
 <button class="tuerchen" style="top:620px; left:330px; width:120px; height:120px; transform:rotate(-6deg);" onclick="oeffneTuerchen(1)">1</button>
 <button class="tuerchen" style="top:590px; left:530px; width:130px; height:130px; transform:rotate(4deg);" onclick="oeffneTuerchen(14)">14</button>
 <button class="tuerchen" style="top:630px; left:740px; width:140px; height:140px; transform:rotate(-5deg);" onclick="oeffneTuerchen(18)">18</button>
@@ -150,7 +170,7 @@ body{
 <button class="tuerchen" style="top:810px; left:180px; width:135px; height:135px; transform:rotate(-4deg);" onclick="oeffneTuerchen(4)">4</button>
 <button class="tuerchen" style="top:790px; left:420px; width:130px; height:130px; transform:rotate(5deg);" onclick="oeffneTuerchen(23)">23</button>
 <button class="tuerchen" style="top:820px; left:680px; width:120px; height:120px; transform:rotate(-3deg);" onclick="oeffneTuerchen(20)">20</button>
-<button class="tuerchen" style="top:770px; left:900px; width:140px; height:140px; transform:rotate(6deg);" onclick="oeffneTuerchen(5)">5</button>
+<button class="tuerchen" style="top:810px; left:900px; width:140px; height:140px; transform:rotate(6deg);" onclick="oeffneTuerchen(5)">5</button>
 
 </div>
 </div>
@@ -163,7 +183,7 @@ left:0;
 width:100%;
 height:100%;
 background:rgba(0,0,0,0.8);
-z-index:1000;
+z-index:2000;
 ">
 
 <div style="
@@ -324,6 +344,204 @@ function oeffneTuerchen(nummer){
             `;
             break;
 
+        case 4:
+            inhalt = `
+                <h2>Willkommen ❤️</h2>
+                <p>
+                Schön, dass du meinen
+                Adventskalender geöffnet hast.
+                </p>
+            `;
+            break;
+
+        case 5:
+            inhalt = `
+                <h2>Unser Foto 📸</h2>
+                <p>
+                Hier kommt später dein Bild hinein.
+                </p>
+            `;
+            break;
+
+        case 6:
+            inhalt = `
+                <h2>Lieblingsvideo 🎥</h2>
+                <p>
+                Hier kommt später das Video hinein.
+                </p>
+            `;
+            break;
+
+        case 7:
+            inhalt = `
+                <h2>Willkommen ❤️</h2>
+                <p>
+                Schön, dass du meinen
+                Adventskalender geöffnet hast.
+                </p>
+            `;
+            break;
+
+        case 8:
+            inhalt = `
+                <h2>Unser Foto 📸</h2>
+                <p>
+                Hier kommt später dein Bild hinein.
+                </p>
+            `;
+            break;
+
+        case 9:
+            inhalt = `
+                <h2>Lieblingsvideo 🎥</h2>
+                <p>
+                Hier kommt später das Video hinein.
+                </p>
+            `;
+            break;
+
+
+        case 10:
+            inhalt = `
+                <h2>Willkommen ❤️</h2>
+                <p>
+                Schön, dass du meinen
+                Adventskalender geöffnet hast.
+                </p>
+            `;
+            break;
+
+        case 11:
+            inhalt = `
+                <h2>Unser Foto 📸</h2>
+                <p>
+                Hier kommt später dein Bild hinein.
+                </p>
+            `;
+            break;
+
+        case 12:
+            inhalt = `
+                <h2>Lieblingsvideo 🎥</h2>
+                <p>
+                Hier kommt später das Video hinein.
+                </p>
+            `;
+            break;
+
+        case 13:
+            inhalt = `
+                <h2>Willkommen ❤️</h2>
+                <p>
+                Schön, dass du meinen
+                Adventskalender geöffnet hast.
+                </p>
+            `;
+            break;
+
+        case 14:
+            inhalt = `
+                <h2>Unser Foto 📸</h2>
+                <p>
+                Hier kommt später dein Bild hinein.
+                </p>
+            `;
+            break;
+
+        case 15:
+            inhalt = `
+                <h2>Lieblingsvideo 🎥</h2>
+                <p>
+                Hier kommt später das Video hinein.
+                </p>
+            `;
+            break;
+
+        case 16:
+            inhalt = `
+                <h2>Willkommen ❤️</h2>
+                <p>
+                Schön, dass du meinen
+                Adventskalender geöffnet hast.
+                </p>
+            `;
+            break;
+
+        case 17:
+            inhalt = `
+                <h2>Unser Foto 📸</h2>
+                <p>
+                Hier kommt später dein Bild hinein.
+                </p>
+            `;
+            break;
+
+        case 18:
+            inhalt = `
+                <h2>Lieblingsvideo 🎥</h2>
+                <p>
+                Hier kommt später das Video hinein.
+                </p>
+            `;
+            break;
+
+        case 19:
+            inhalt = `
+                <h2>Willkommen ❤️</h2>
+                <p>
+                Schön, dass du meinen
+                Adventskalender geöffnet hast.
+                </p>
+            `;
+            break;
+
+        case 20:
+            inhalt = `
+                <h2>Unser Foto 📸</h2>
+                <p>
+                Hier kommt später dein Bild hinein.
+                </p>
+            `;
+            break;
+
+        case 21:
+            inhalt = `
+                <h2>Lieblingsvideo 🎥</h2>
+                <p>
+                Hier kommt später das Video hinein.
+                </p>
+            `;
+            break;
+
+        case 22:
+            inhalt = `
+                <h2>Willkommen ❤️</h2>
+                <p>
+                Schön, dass du meinen
+                Adventskalender geöffnet hast.
+                </p>
+            `;
+            break;
+
+        case 23:
+            inhalt = `
+                <h2>Unser Foto 📸</h2>
+                <p>
+                Hier kommt später dein Bild hinein.
+                </p>
+            `;
+            break;
+
+        case 24:
+            inhalt = `
+                <h2>Lieblingsvideo 🎥</h2>
+                <p>
+                Hier kommt später das Video hinein.
+                </p>
+            `;
+            break;
+
+
         default:
             inhalt = `
                 <h2>${titeltexte[nummer]}</h2>
@@ -342,7 +560,16 @@ function schliessePopup(){
 
     document.getElementById("popup").style.display =
         "none";
-}
+    }
+
+    document.getElementById("popup").addEventListener("click", function(e){
+
+    if(e.target === this){
+        schliessePopup();
+    }
+
+});
+
 window.onload = function(){
 
     geoeffneteTuerchen.forEach(function(nummer){
@@ -369,7 +596,7 @@ window.onload = function(){
             "rgba(255, 217, 0, 0.911)";
 
             button.style.borderColor =
-            "#c8ffb0";
+            "rgba(255, 217, 0, 0.911)";
         }
 
     });

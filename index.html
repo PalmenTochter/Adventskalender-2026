@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mein Adventskalender</title>
+
+<style>
+
+body{
+    font-family:Arial,sans-serif;
+    text-align:center;
+    color:white;
+    padding:20px;
+    margin:0;
+    position:relative;
+}
+
+body::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+
+    background-image:url("Hintergrund.jpg");
+
+    background-size:90%;
+    background-position:center 55%;
+
+    filter:grayscale(30%) brightness(1.15);
+    z-index:-2;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+
+    background:rgba(255,255,255,0.35);
+
+    z-index:-1;
+}
+
+h1{
+    margin-bottom:30px;
+}
+
+.kalender{
+    position:relative;
+    width:1100px;
+    height:1000px;
+    margin:auto;
+}
+
+.tuerchen{
+    position:absolute;
+    background:#9d0015;
+    color:rgba(255, 217, 0, 0.911);
+    border:3px solid rgba(255, 217, 0, 0.911);
+    border-radius:12px;
+    font-size:42px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:all 0.3s ease;
+    box-shadow:0 6px 15px rgba(0,0,0,0.5);
+    touch-action:manipulation;
+}
+
+.tuerchen:hover{
+    transform:scale(1.1);
+    background:#9d0015;
+}
+
+.titel{
+    color:white;
+    font-size:14px;
+    font-weight:bold;
+    text-align:center;
+    width:140px;
+    margin-top:5px;
+    text-shadow:1px 1px 3px black;
+}
+
+.herz{
+    position:fixed;
+    top:-50px;
+    color:#650715;
+    font-size:50px;
+    pointer-events:none;
+    animation:fallen linear forwards;
+    z-index:999;
+}
+
+@keyframes fallen{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+
+    10%{
+        opacity:0.8;
+    }
+
+    100%{
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+@media (max-width: 800px){
+    .kalender{
+        transform:scale(0.45);
+        transform-origin:top center;
+        margin-left:-280px;
+    }
+    h1{
+        font-size:28px;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+<h1>🎄 Mein Adventskalender 🎄</h1>
+
+<div class="kalender">
+
+<button class="tuerchen" style="top:30px; left:40px; width:140px; height:140px; transform:rotate(-4deg);" onclick="oeffneTuerchen(17)">17</button>
+<button class="tuerchen" style="top:20px; left:240px; width:130px; height:130px; transform:rotate(5deg);" onclick="oeffneTuerchen(8)">8</button>
+<button class="tuerchen" style="top:40px; left:450px; width:115px; height:115px; transform:rotate(-3deg);" onclick="oeffneTuerchen(13)">13</button>
+<button class="tuerchen" style="top:30px; left:650px; width:140px; height:140px; transform:rotate(4deg);" onclick="oeffneTuerchen(21)">21</button>
+<button class="tuerchen" style="top:25px; left:860px; width:120px; height:120px; transform:rotate(-5deg);" onclick="oeffneTuerchen(11)">11</button>
+<button class="tuerchen" style="top:210px; left:90px; width:130px; height:130px; transform:rotate(6deg);" onclick="oeffneTuerchen(9)">9</button>
+<button class="tuerchen" style="top:190px; left:310px; width:115px; height:115px; transform:rotate(-4deg);" onclick="oeffneTuerchen(16)">16</button>
+<button class="tuerchen" style="top:220px; left:520px; width:130px; height:130px; transform:rotate(3deg);" onclick="oeffneTuerchen(2)">2</button>
+<button class="tuerchen" style="top:200px; left:740px; width:145px; height:145px; transform:rotate(-6deg);" onclick="oeffneTuerchen(6)">6</button>
+<button class="tuerchen" style="top:230px; left:930px; width:120px; height:120px; transform:rotate(5deg);" onclick="oeffneTuerchen(12)">12</button>
+<button class="tuerchen" style="top:390px; left:40px; width:120px; height:120px; transform:rotate(-5deg);" onclick="oeffneTuerchen(3)">3</button>
+<button class="tuerchen" style="top:410px; left:250px; width:130px; height:130px; transform:rotate(4deg);" onclick="oeffneTuerchen(10)">10</button>
+<button class="tuerchen" style="top:380px; left:470px; width:150px; height:150px; transform:rotate(-3deg);" onclick="oeffneTuerchen(24)">24</button>
+<button class="tuerchen" style="top:420px; left:670px; width:130px; height:130px; transform:rotate(6deg);" onclick="oeffneTuerchen(19)">19</button>
+<button class="tuerchen" style="top:390px; left:890px; width:120px; height:120px; transform:rotate(-4deg);" onclick="oeffneTuerchen(15)">15</button>
+<button class="tuerchen" style="top:600px; left:100px; width:140px; height:140px; transform:rotate(5deg);" onclick="oeffneTuerchen(7)">7</button>
+<button class="tuerchen" style="top:620px; left:330px; width:120px; height:120px; transform:rotate(-6deg);" onclick="oeffneTuerchen(1)">1</button>
+<button class="tuerchen" style="top:590px; left:530px; width:130px; height:130px; transform:rotate(4deg);" onclick="oeffneTuerchen(14)">14</button>
+<button class="tuerchen" style="top:630px; left:740px; width:140px; height:140px; transform:rotate(-5deg);" onclick="oeffneTuerchen(18)">18</button>
+<button class="tuerchen" style="top:600px; left:940px; width:120px; height:120px; transform:rotate(3deg);" onclick="oeffneTuerchen(22)">22</button>
+<button class="tuerchen" style="top:810px; left:180px; width:135px; height:135px; transform:rotate(-4deg);" onclick="oeffneTuerchen(4)">4</button>
+<button class="tuerchen" style="top:790px; left:420px; width:130px; height:130px; transform:rotate(5deg);" onclick="oeffneTuerchen(23)">23</button>
+<button class="tuerchen" style="top:820px; left:680px; width:120px; height:120px; transform:rotate(-3deg);" onclick="oeffneTuerchen(20)">20</button>
+<button class="tuerchen" style="top:770px; left:900px; width:140px; height:140px; transform:rotate(6deg);" onclick="oeffneTuerchen(5)">5</button>
+
+</div>
+
+<div id="popup" style="
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.8);
+z-index:1000;
+">
+
+<div style="
+background:#e6e6e6;
+color:#9d0015;
+width:90%;
+max-width:700px;
+margin:5% auto;
+padding:30px;
+border-radius:15px;
+position:relative;
+border:3px solid #9d0015;
+box-shadow:0 0 25px rgba(0,0,0,0.4);
+">
+
+<button onclick="schliessePopup()"
+style="
+position:absolute;
+right:15px;
+top:15px;
+font-size:24px;
+border:none;
+background:none;
+cursor:pointer;
+color:#9d0015
+font-weight:bold;
+">
+✖
+</button>
+
+<div id="popupInhalt"></div>
+
+</div>
+
+</div>
+
+<script>
+
+const titeltexte = {
+    1:"Willkommen ❤️",
+    2:"Unser Foto 📸",
+    3:"Lieblingsvideo 🎥",
+    4:"Erinnerung ✨",
+    5:"Überraschung 🎁",
+    6:"Lieblingslied 🎵",
+    7:"Kleiner Gruß ❤️",
+    8:"Rätsel 🤔",
+    9:"Winterfoto ❄️",
+    10:"Für dich ❤️",
+    11:"Lächeln 😊",
+    12:"Halbzeit 🎄",
+    13:"Erinnerung ✨",
+    14:"Gemeinsamer Moment",
+    15:"Lieblingsbild 📷",
+    16:"Videobotschaft 🎥",
+    17:"Etwas Lustiges 😄",
+    18:"Weißt du noch?",
+    19:"Kleine Freude ✨",
+    20:"Fast geschafft 🎄",
+    21:"Überraschung 🎁",
+    22:"Ein Wunsch ⭐",
+    23:"Morgen ist Weihnachten",
+    24:"Frohe Weihnachten 🎅"
+};
+
+let geoeffneteTuerchen =
+JSON.parse(
+localStorage.getItem("geoeffneteTuerchen")
+) || [];
+
+function oeffneTuerchen(nummer){
+
+    /* Zum Testen */
+    const tag = 24;
+    const monat = 12;
+
+    /* Für den echten Kalender später:
+    const heute = new Date();
+    const tag = heute.getDate();
+    const monat = heute.getMonth() + 1;
+    */
+
+    if(monat !== 12){
+        alert("Die Türchen können erst im Dezember geöffnet werden 🎄");
+        return;
+    }
+
+    if(tag < nummer){
+        alert(
+            "Dieses Türchen kann erst am "
+            + nummer +
+            ". Dezember geöffnet werden 🎁"
+        );
+        return;
+    }
+
+    const button =
+        document.querySelector(
+            'button[onclick="oeffneTuerchen('
+            + nummer +
+            ')"]'
+        );
+
+    if(button){
+
+    button.innerHTML =
+    nummer +
+    "<div style='font-size:11px; line-height:1.1; margin-top:5px;'>" +
+    titeltexte[nummer] +
+    "</div>";
+
+    button.style.background = "#2e7d32";
+    button.style.color = "white";
+    button.style.borderColor = "#c8ffb0";
+
+    if(!geoeffneteTuerchen.includes(nummer)){
+
+        geoeffneteTuerchen.push(nummer);
+
+        localStorage.setItem(
+            "geoeffneteTuerchen",
+            JSON.stringify(
+                geoeffneteTuerchen
+            )
+        );
+    }
+}
+
+    let inhalt = "";
+
+    switch(nummer){
+
+        case 1:
+            inhalt = `
+                <h2>Willkommen ❤️</h2>
+                <p>
+                Schön, dass du meinen
+                Adventskalender geöffnet hast.
+                </p>
+            `;
+            break;
+
+        case 2:
+            inhalt = `
+                <h2>Unser Foto 📸</h2>
+                <p>
+                Hier kommt später dein Bild hinein.
+                </p>
+            `;
+            break;
+
+        case 3:
+            inhalt = `
+                <h2>Lieblingsvideo 🎥</h2>
+                <p>
+                Hier kommt später das Video hinein.
+                </p>
+            `;
+            break;
+
+        default:
+            inhalt = `
+                <h2>${titeltexte[nummer]}</h2>
+                <p>Inhalt folgt 😊</p>
+            `;
+    }
+
+    document.getElementById("popupInhalt").innerHTML =
+        inhalt;
+
+    document.getElementById("popup").style.display =
+        "block";
+}
+
+function schliessePopup(){
+
+    document.getElementById("popup").style.display =
+        "none";
+}
+window.onload = function(){
+
+    geoeffneteTuerchen.forEach(function(nummer){
+
+        const button =
+        document.querySelector(
+          'button[onclick="oeffneTuerchen('
+          + nummer +
+          ')"]'
+        );
+
+        if(button){
+
+            button.innerHTML =
+            nummer +
+            "<div style='font-size:11px; line-height:1.1; margin-top:5px;'>" +
+            titeltexte[nummer] +
+            "</div>";
+
+            button.style.background =
+            "#6b0010";
+
+            button.style.color =
+            "rgba(255, 217, 0, 0.911)";
+
+            button.style.borderColor =
+            "#c8ffb0";
+        }
+
+    });
+
+};
+
+function erzeugeHerz(){
+
+    const herz = document.createElement("div");
+
+    herz.classList.add("herz");
+
+    herz.innerHTML = "❤️";
+
+    herz.style.left =
+        Math.random() * window.innerWidth + "px";
+
+    herz.style.fontSize =
+        (35 + Math.random() * 20) + "px";
+
+    herz.style.animationDuration =
+        (8 + Math.random() * 8) + "s";
+
+    document.body.appendChild(herz);
+
+    setTimeout(function(){
+        herz.remove();
+    },16000);
+}
+
+setInterval(erzeugeHerz,1100);
+
+</script>
+</body>
+</html>

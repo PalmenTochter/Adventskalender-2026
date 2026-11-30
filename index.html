@@ -322,14 +322,12 @@ localStorage.getItem("geoeffneteTuerchen")
 function oeffneTuerchen(nummer){
 
     /* Zum Testen */
-    const tag = 24;
-    const monat = 12;
-
-    /* Für den echten Kalender später:
+    // const tag = 24;
+    // const monat = 12;
     const heute = new Date();
     const tag = heute.getDate();
     const monat = heute.getMonth() + 1;
-    */
+    
 
     if(monat !== 12){
         alert("Die Türchen können erst im Dezember geöffnet werden 🎄");
@@ -525,7 +523,7 @@ function oeffneTuerchen(nummer){
                 <h2>Seelen</h2>
                 <p>
                 „Was ist ein Freund? Eine einzelne Seele, die in zwei Körpern wohnt.“
-                —— Aristoteles<br>
+                — Aristoteles<br>
                 <br>
                 Sobald ich dir in die Augen schaue, weiß ich, dass du mir in die Seele schaust und verstehst und wir beide verbunden sind. Du siehst die Wolke, die über meinem Kopf schwebt, egal, ob sie düster oder locker ist. Und aus unserer Umarmung kann ich lesen, was du gerade denkst und fühlst.<br>
                 <br>
@@ -571,7 +569,7 @@ function oeffneTuerchen(nummer){
                 <h2>Wiedererkennen</h2>
                 <p>
                 „Lieben heißt, sich selbst in einem anderen zu finden und sich darin zu verlieren.“
-                -— Oscar Wilde<br>
+                — Oscar Wilde<br>
                 <br>
                 Wir beide passen besser, als ich mir je hätte vorstellen können. Und es sind die kleinen Momente, die uns lebendig machen. <br>
                 Ich kann in deiner Gegenwart sein, wie ich will. Ich lerne wieder, mich über die kleinsten Dinge zu freuen und erzähle begeistert davon, denn du genießt es und freust dich mit mir.<br>
@@ -1073,7 +1071,7 @@ window.onload = function(){
     </p>
 `;
 
-// document.getElementById("popup").style.display = "block";
+document.getElementById("popup").style.display = "block";
     geoeffneteTuerchen.forEach(function(nummer){
 
         const button =

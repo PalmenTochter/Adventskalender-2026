@@ -62,11 +62,14 @@ body{
 .tuerchen{
     position:absolute;
     background:#9d0015;
-    color:rgba(255, 217, 0, 0.911);
-    border:3px solid rgba(255, 217, 0, 0.911);
+    color:rgba(255, 219, 12, 0.61);
+    border:3px solid rgba(255, 219, 12, 0.61);
     border-radius:12px;
     font-size:42px;
     font-weight:bold;
+   font-family:"Times New Roman", serif;
+    font-style:italic;
+    letter-spacing:1px;
     cursor:pointer;
     transition:all 0.3s ease;
     box-shadow:0 6px 15px rgba(0,0,0,0.5);
@@ -238,9 +241,19 @@ linear-gradient(
 #f4eedc 0%,
 #ebe0be 100%
 );
-color:#9d0015;
+color:#48000a;
+
+font-family:'Times New Roman', serif;
+font-style:normal;
+letter-spacing:1px;
+line-height:1.6;
+
 width:90%;
-max-width:700px;
+max-width:900px;
+
+max-height:85vh;
+overflow-y:auto;
+
 margin:5% auto;
 padding:30px;
 border-radius:15px;
@@ -370,9 +383,8 @@ function oeffneTuerchen(nummer){
 
         case 1:
             inhalt = `
-                <h2>Eine Reise</h2>
+                <h2>Eine Reise ins Ungewisse</h2>
                 <p>
-                Eine Reise ins Ungewisse.<br>
                 Erst einen kleinen Schritt gemacht,<br>
                 weitergelaufen ohne konkretes Ziel.<br>
                 Unerwartet angekommen,<br>
@@ -408,9 +420,9 @@ function oeffneTuerchen(nummer){
                 Der Blick, den es nur zwischen uns gibt.<br>
                 Und nur du weißt, was er zu bedeuten hat.<br>
                 <br>
-                Bemerkst du diese Veränderungen?
-
-
+                Ich liebe dich!<br>
+                <br>
+                Bemerkst du so etwas an dir auch?
                 </p>
             `;
             break;
@@ -420,19 +432,21 @@ function oeffneTuerchen(nummer){
                 <h2>Dinge, die dich ausmachen</h2>
                 <p><br>
                 Du bist aufgeschlossen, und du hast diese Art, die Menschen in deiner Umgebung ein gutes Gefühl gibt. Dir ist nicht bewusst, wie viele Menschen in deinem Leben für dich da wären.<br>
+                <br>
                 Du liebst deine Kinder. Du würdest alles für sie tun und sie wissen gar nicht, wie oft du dich hintenanstellst, damit es ihnen gut geht. Aber das tust du gerne, denn sie sind das Wichtigste in deinem Leben.<br>
                 <br>
-                Du kannst dich für die kleinen Dinge begeistern: einen schönen Wintertag, den Moment mit Tjalda vor dem Klavier oder die kleinen Augenblicke, die das Leben schöner machen. Gleichzeitig kannst du unglaublich emotional werden, wenn dich etwas bewegt. Du hast diese emotionale Seite, die du nicht gerne zeigst.<br>
+                Du kannst dich für die kleinen Dinge begeistern: einen schönen Wintertag, den Moment mit Tjalda vor dem Klavier oder einfache kleinen Augenblicke, die das Leben schöner machen. Gleichzeitig kannst du unglaublich emotional werden, wenn dich etwas bewegt. Du hast diese emotionale Seite, die du nicht gerne zeigst.<br>
                 Manchmal sehe ich an deinem Blick, dass da so viel mehr ist, als du mir erzählen möchtest. Manchmal erzählst du einfach und ich darf dich wieder ein bisschen besser kennenlernen.<br>
                 <br>
                 Manchmal hast du so starke Selbstzweifel.<br>
-                Du fragst dich, ob du zu viel bist; zu viel Liebe spürst, zu viele „ich liebe dichs“ sagst und mich zu oft Zauberfrau nennst.<br>
-                Im nächsten Moment meinst du, dass du nicht genug bist. Du verstehst nicht, warum ich dich liebe, welche Gründe es dafür geben sollte. Als müsstest du etwas leisten, um meine Liebe zu verdienen.<br>
-                <br>
+                Du fragst dich, ob du zu viel bist; zu viel Liebe spürst, zu viele „Ich liebe dichs“ sagst und mich zu oft Zauberfrau nennst.<br>
+                Und im nächsten Moment meinst du, dass du nicht genug bist. Du verstehst nicht, warum ich dich liebe, welche Gründe es dafür geben sollte. Als müsstest du etwas leisten, um meine Liebe zu verdienen.<br>
                 Du musst nichts leisten, nichts sagen, dich nicht verändern. Du darfst und sollst sein, wie du bist, mit all deiner Liebe, deinen Zweifeln, deinen Emotionen und allem, was dich ausmacht.<br>
                 <br>
                 Vertraue auf dich und deine herzliche Art. Vertraue darauf, dass du ein guter Mensch bist. Ein toller Mensch.<br>
-                Gibt es eine Seite, die ich noch gar nicht kenne?<br>
+                Vielleicht einer der besten Menschen, die ich je kennengelernt habe.<br>
+                <br>
+                Meinst du, es gibt eine Seite, die ich noch gar nicht kenne?<br>
                 </p>
             `;
             break;
@@ -444,7 +458,7 @@ function oeffneTuerchen(nummer){
                 „Einen wahren Freund erkennt man nicht an guten Tagen, sondern in den Tagen der Not.“
                 — Konfuzius<br>
                 <br>
-                Jemanden lieben heißt jemandem verzeihen zu können. Jemandem so sehr zu lieben, wie ich dich liebe, heißt nicht nur verzeihen, sondern sich, trotz allem, was passiert ist, aller Kränkung und aller Wut, für den Moment hintenanzustellen. Es bedeutet auszuhalten und für die Freundschaft, wegen der man diese Emotionen hat, zu kämpfen, ab und an auch mal gegen sich selber.<br>
+                Jemanden lieben heißt jemandem verzeihen zu können. Jemanden so sehr zu lieben, wie ich dich liebe, heißt, nicht nur verzeihen, sondern sich, trotz aller Kränkung und aller Wut, für den Moment hintenanzustellen. Es bedeutet auszuhalten und für die Freundschaft, wegen der man diese Emotionen hat, zu kämpfen, ab und an auch mal gegen sich selber.<br>
                 <br>
                 Was bedeutet es für dich, auch in schwierigen Zeiten füreinander da zu sein?
                 </p>
@@ -455,11 +469,11 @@ function oeffneTuerchen(nummer){
             inhalt = `
                 <h2>Partner in Crime</h2>
                 <p>
-                Ich kann mir keinen besseren Partner in Crime vorstellen als dich.<br>
-                Wir haben ähnliche Ideen und Vorstellungen und wir wissen, wie wir unseren Zielen näherkommen und sie erreichen.<br>
+                Manchmal frage ich micht, wieso die Zusammenarbeit mit dir so selbstversändlich wirkt.
+                Aber: Ich kann mir keinen besseren Partner in Crime vorstellen als dich.<br>
                 Wir verstehen uns ohne Worte, nur ein kurzer Blick und ich weiß, was du denkst.<br>
                 <br>
-                Mit dir zusammenzuarbeiten ist, als hätten wir nie etwas anderes gemacht. Auch wenn wir unterschiedlicher Meinung sind, schaffen wir es einen Kompromiss zu schließen und diesen zu verfolgen.<br>
+                Mit dir zusammenzuarbeiten ist, als hätten wir nie etwas anderes gemacht. Auch wenn wir unterschiedlicher Meinung sind, schaffen wir es einen Kompromiss zu schließen und diesen zu verfolgen und unser Ziel zu erreichen.<br>
                 <br>
                 Unsere zwei Stimmen gegen die zwei von Markus und am Ende können wir alles schaffen.<br>
                 Die Momente, in denen wir zusammensitzen und leise flüstern, über Dinge diskutieren, über Andere lästern und lachen können, sie retten so manches Mal meinen Tag.<br>
@@ -477,24 +491,26 @@ function oeffneTuerchen(nummer){
             inhalt = `
                 <h2>(Un)schöner Blick in die Vergangenheit - Verletzt</h2>
                 <p>
-                Hiermit möchte ich dir nicht wehtun. Ich möchte, dass du das große Chaos verstehst, dass in meinem Kopf war und in manchen Momenten noch ist. Die Sachen kommen teilweise aus meinem tiefsten Gefühl. <br>
+                Hiermit möchte ich dir nicht wehtun. Ich möchte, dass du das große Chaos verstehst, dass in meinem Kopf war und in manchen Momenten noch ist. Die Sachen kamen teilweise aus meinem Innersten und teilsweise nicht in meinen besten Momenten. <br>
+                <br>
                 10.12. <br>
                 Ich bin einfach so unglaublich enttäuscht. Ich fühle mich richtig verraten. <br>
-                <br>
+                ...<br>
                 Und das allerschlimmste… Ich möchte dich nicht verlieren. Ich hab dich so unglaublich gerne und genieße jedes Gespräch und jede Minute mit dir, dass ich es nicht missen möchte.<br>
-                <br>
-                Jede Aussage darüber, wie wichtig ich dir bin, wie viel Liebe du für mich empfindest weiß ich nicht mehr einzuordnen.<br>
+                ...<br>
+                Jede Aussage darüber, wie wichtig ich dir bin, wie viel Liebe du für mich empfindest, weiß ich nicht mehr einzuordnen.<br>
                 <br>
 
                 12.12.<br>
                 Ich bin nicht mehr so wütend gewesen heute, nicht mehr so enttäuscht.<br>
-                <br>
+                ...<br>
                 Ich verzeihe dir nicht, aber ich kann warten. Ich kann es auf Eis legen und wir schauen, was sich entwickelt. Ich rede mit dir, wenn du reden möchtest. Ich nehme dich in den Arm, wenn du Nähe brauchst. Ich werde dir zuhören, dir Rat geben und dir aber auch mit wahren Worten antworten. Ich bin da für dich.<br>
-                <br>
+                ...<br>
                 Ich möchte wieder den Mann, der lacht oder lächelt und dadurch mein Herz öffnet… der mich liest… der mich Dinge fragt und Antworten bekommt, die ich nie jemanden zu erzählen gedacht hätte… der Stille und Ruhe in mich bringen kann… der Späße macht und mich zum Lachen bringt… der mein liebster Gesprächspartner ist.<br>
-                <br>
+                ...<br>
                 Auch nach allem vertraue ich dir und möchte einfach nur der Anker sein, den du gerade brauchst.<br>
                 <br>
+
                 14.12.<br>
                 Die Angst dich zu verlieren ist so viel größer als das Gefühl, dass wegen deiner Lüge in mir ist.<br>
                 <br>
@@ -522,9 +538,11 @@ function oeffneTuerchen(nummer){
             inhalt = `
                 <h2>Dein Einfluss</h2>
                 <p>
-                Wenn ich etwas schaffe, was ich mir nicht zugetraut habe, dann denke ich an dich, an deine aufmunternden Worte, die mich anfeuern und mir das Selbstbewusstsein geben, welches ich selber manchmal nicht aufbringen kann. An deine Worte, was für ein toller Mensch ich bin und wie froh man sein kann mich zu haben.<br>
+                Wenn ich etwas schaffe, was ich mir eigentlich nicht zutraue, dann denke ich an dich, an deine aufmunternden Worte, die mich anfeuern und mir das Selbstbewusstsein geben, welches ich selber manchmal nicht aufbringen kann. An deine Worte, was für ein toller Mensch ich bin und wie froh man sein kann mich zu haben.<br>
                 <br>
-                Dir ist nicht bewusst, wie viel du für mich getan hast. Was du bewirkt hast und wie viel ich über mich gelernt habe, wie sehr du mein Selbstbewusstsein geboostet und meine Selbstzweifel verringert hast. Wie groß dein Einfluss ist und wie sehr du daran beteiligt bist, dass ich gerade bin, wer ich bin.<br>
+                Dir ist nicht bewusst, wie viel du für mich getan hast. Was du bewirkt hast und wie viel ich über mich gelernt habe, wie sehr du mein Selbstbewusstsein geboostet und meine Selbstzweifel verringert hast. Du kannst dir nicht vorstellen, wie groß dein Einfluss ist und wie sehr du daran beteiligt bist, dass ich gerade bin, wer ich bin.<br>
+                <br>
+                Danke!<br>
                 <br>
                 Welche Veränderung im letzten Jahr ist dir am meisten aufgefallen?
                 </p>
@@ -555,8 +573,9 @@ function oeffneTuerchen(nummer){
                 „Lieben heißt, sich selbst in einem anderen zu finden und sich darin zu verlieren.“
                 -— Oscar Wilde<br>
                 <br>
-                Wir beide passen besser, als ich mir je hätte vorstellen können. Es sind die kleinen Momente, die uns lebendig machen. <br>
-                Ich kann in deiner Gegenwart sein, wie ich will. Ich lerne wieder, mich über die kleinsten Dinge zu freuen und erzähle es, denn du genießt es und freust dich mit mir. Außerdem kann ich wieder die kurzen, ruhigen Momente genießen.<br>
+                Wir beide passen besser, als ich mir je hätte vorstellen können. Und es sind die kleinen Momente, die uns lebendig machen. <br>
+                Ich kann in deiner Gegenwart sein, wie ich will. Ich lerne wieder, mich über die kleinsten Dinge zu freuen und erzähle begeistert davon, denn du genießt es und freust dich mit mir.<br>
+                Zudem schaffe ich es bei dir wieder die kurzen, ruhigen Momente genießen.<br>
                 <br>
                 Welche Seite an dir hast du durch unsere Verbindung wieder neu entdeckt?
                 </p>
@@ -569,7 +588,7 @@ function oeffneTuerchen(nummer){
                 <p>
                Wir telefonieren, reden über unsere Leben, die kleinen Dinge, die nichtig erscheinen, aber für uns Wichtigkeit haben.<br>
                 <br>
-                Wir sind am selben Ort, aber mit Abstand. Immer wieder schauen wie zueinander… verstohlen… irgendwann treffen sich unsere Blicke und wir müssen Lächeln.<br>
+                Wir sind am selben Ort, aber mit Abstand. Immer wieder schauen wir zueinander… verstohlen… irgendwann treffen sich unsere Blicke und wir müssen Lächeln.<br>
                 <br>
                 Wir liegen beieinander. Nackt beobachten wir den anderen, küssen uns, lieben uns, berühren uns, reden und bekommen nicht genug voneinander.<br>
                 <br>
@@ -577,7 +596,7 @@ function oeffneTuerchen(nummer){
                 <br>
                 Wir sitzen zusammen und reden und die Themen werden tiefgründiger… du öffnest dich… immer ein kleines Stückchen mehr.<br>
                 <br>
-                Fällt dir noch etwas ein, was dich an uns erinnert?
+                Hast du noch ein paar Augenblicke, an die du gerne denkst?
                 </p>
             `;
             break;
@@ -613,13 +632,13 @@ function oeffneTuerchen(nummer){
                 Es ist wie ein Sonnenstrahl, der für einen Moment dein Gesicht erwärmt. Jeder, dem du nur ein Lächeln schenkst, fühlt sich ein Stückchen besser. Jedem, dem du eine Umarmung gibst, wird ein wenig wärmer ums Herz. Und für mich bist du eine unendliche Quelle an Licht und Liebe.<br>
                 <br>
                 Weißt du, was passiert, wenn du mich das erste Mal anschaust?<br>
-                <br>
                 Es ist wie ein Pfeil, der mich mitten ins Herz trifft. Du kommst zu mir, du siehst mich an und ich sehe deine Seele. In deinem Lächeln erkenne ich jede Sekunde deines bisherigen Tages. Ich sehe den Schmerz und die Freude, die du mit dir herumträgst. Ich sehe die Liebe, die du versteckst und so gerne rauslassen würdest. Ich sehe dich.<br>
                 <br>
                 Weißt du, was passiert, wenn wir miteinander sprechen?<br>
                 Es ist wie auf einer Wolke sitzen und fliegen. Mit dir sind die Momente leichter. Mit dir sind selbst zwei Meinungen nur ein kleines Hindernis und kein Problem. Jeder Konflikt wird zu einem Dialog, der uns näherbringt. Ich genieße jede Sekunde mit dir, weil du mich verstehst und erkennst. <br>
+                <br>
                 Weißt du, was passiert, wenn ich dich anschaue?<br>
-                Du bist wie ein gutes Buch, bevor ich das letzte Kapitel lese, fange ich wieder von vorne an und lese jede Seite ein weiteres Mal. Ich versuche mir jedes Detail zu merken und zwischen den Zeilen zu lesen. Ich lerne dich besser kennen, finde Detail um Detail und jedes davon animiert mich dazu, das Buch noch einmal von vorne zu beginnen.
+                Du bist wie ein gutes Buch, bevor ich das letzte Kapitel lese, fange ich wieder von vorne an und lese jede Seite ein weiteres Mal. Ich versuche mir jedes Detail zu merken und zwischen den Zeilen zu lesen. Ich lerne dich besser kennen, finde Detail um Detail und jedes davon animiert mich dazu, das Buch noch einmal von vorne zu beginnen.<br>
                 <br>
                 Was meinst du, welche Seite ich noch nicht gelesen habe?
                 </p>
@@ -631,11 +650,12 @@ function oeffneTuerchen(nummer){
                 <h2>Unsere kleinen Pausen</h2>
                 <p>
                 In deiner Nähe scheint das Leben leichter, die Gedanken werden leiser, die Gefühle werden lauter. Sobald unsere Augen sich treffen, wird mein Herz größer. An deiner Seite fühle ich mich am richtigen Ort angekommen. Ich kann bei dir einfach ich sein.<br>
-                Ich liebe nicht nur die großen Momente, sondern vor allem die kleinen, die wir uns heimlich nehmen. Neben dir in der Halle stehen und unsere Ellenbogen berühren sich; vor dir sitzen und mich an deine Knie anlehnen; die verstohlenen Berührungen; die heimlichen und schnellen Küsse in der Kabine; die kurzen Telefonate, nur damit der andere weiß, wie es einem geht und wie der Tag war; mit dir eine rauchen und nur kurz so tun, als gäbe es nur uns zwei. Kleine Pausen, die mich glücklich machen.<br>
+                Ich liebe nicht nur die großen Momente, sondern vor allem die kleinen, die wir uns heimlich nehmen. Neben dir in der Halle stehen und unsere Ellenbogen berühren sich; vor dir sitzen und mich an deine Knie anlehnen; die verstohlenen Berührungen; die heimlichen und schnellen Küsse in der Kabine; die kurzen Telefonate, nur damit der andere weiß, wie es einem geht und wie der Tag war; mit dir eine rauchen und nur kurz so tun, als gäbe es nur uns zwei.<br>
+                Kleine Pausen, die mich glücklich machen.<br>
                 <br>
                 Und wenn wir uns voneinander trennen, denke ich sofort an den nächsten Moment, an dem wir uns sehen werden und dein Geruch klebt an mir und trägt mich durch die nächsten Stunden.<br>
                 <br>
-                Kannst du diese Pausen genauso genießen?
+                Genießt du diese Pausen genauso?
                 </p>
             `;
             break;
@@ -649,7 +669,7 @@ function oeffneTuerchen(nummer){
                 <br>
                 Trotz all deiner Trauer und Verzweiflung hast du mich nie alleine gelassen. Ich war dir weiter wichtig und meine Sorgen lagen dir am Herzen, obwohl du genug mit dir zu tun hattest. Dafür bin ich unendlich dankbar.<br>
                 <br>
-                Trotz all meiner Wut und Enttäuschung habe ich dich nie alleine gelassen. Du und unsere Freundschaft war mir wichtiger, als der Fehltritt.<br>
+                Trotz all meiner Wut und Enttäuschung habe ich dich nie alleine gelassen. Du und unsere Freundschaft waren mir wichtiger, als der Fehltritt. Für diese Entscheidung bon ich unendlich dankbar.<br>
                 <br>
                 Die Frage heute erübrigt sich…<br>
                 Ich liebe dich!
@@ -661,7 +681,7 @@ function oeffneTuerchen(nummer){
             inhalt = `
                 <h2>Eine vollkommene Freundschaft</h2>
                 <p>
-                Aristoteles beschreibt die höchste Form der Freundschaft als eine Verbindung, in der man dem anderen Glück um seiner selbst willen wünscht.<br>
+                Aristoteles beschreibt die höchste Form der Freundschaft als eine Verbindung, in der man dem anderen Glück um seiner selbst Willen wünscht.<br>
                 Laut Kant ist die vollkommene Freundschaft eine Verbindung zweier Menschen durch gegenseitige Liebe und Achtung.<br>
                 <br>
                 Diese Aspekte von Freundschaft sind die, welche unsere so Besonders macht.<br>
@@ -704,15 +724,15 @@ function oeffneTuerchen(nummer){
                 <p>
                 28.03.<br>
                 Wir haben es endlich Beide zugegeben: Ich liebe dich und du mich und wir werden es niemals erfüllen, aber wir gehören irgendwie zusammen.<br>
-                <br>
-                Meine Gefühle für dich sind unendlich. Eine unglaublich tiefe Verbundenheit, die ich für dich empfinde; ein unfassbar alles umfassendes Vertrauen; es ist das Gefühl von zuhause, das ich habe, wenn ich in deiner Nähe bin; das Wissen, dass ich in deiner Nähe immer ein Lachen auf den Lippen habe, immer ein klein bisschen glücklicher und zufriedener bin als vorher; das Wissen, dass du da bist und mich nimmst, wie ich bin und mich liebst, wie ich bin.<br>
+                ...<br>
+                Meine Gefühle für dich sind unendlich. Eine unglaublich tiefe Verbundenheit, die ich für dich empfinde; ein unfassbar alles umfassendes Vertrauen; es ist das Gefühl von Zuhause, das ich habe, wenn ich in deiner Nähe bin; das Wissen, dass ich in deiner Nähe immer ein Lachen auf den Lippen habe, immer ein klein bisschen glücklicher und zufriedener bin als vorher; das Wissen, dass du da bist und mich nimmst, wie ich bin und mich liebst, wie ich bin.<br>
                 <br>
                 15.04.<br>
                 Es ist Verbundenheit. Liebe, Freundschaft, Familie und Anziehung zugleich, in einem Ausmaß, dass ich nicht erklären kann.<br>
                 <br>
                 05.05.<br>
                 Du bist immer da für mich und ich sage dir, das ist ein unglaublich wunderbares Gefühl. Ich weiß, dass du irgendwo stehst und darauf achtest, ob es mir gut geht. <br>
-                <br>
+                ...<br>
                 Ich sollte eigentlich immer noch wütend auf dich sein, aber ich kann es nicht wirklich. Manchmal kommt es, ein kleines bisschen, aber eigentlich habe ich dir voll und ganz verziehen.
                 </p>
             `;
@@ -834,6 +854,8 @@ function oeffneTuerchen(nummer){
                 Ich wünsche mir, dass unsere Beziehung nie endet, unsere Freundschaft für immer bleibt. Sie ist im Moment eins der wichtigsten Dinge in meinem Leben.<br>
                 Sie hat zwar einen Anfang, aber hoffentlich nie ein Ende.<br>
                 <br>
+                Ich liebe dich bis zum Schluss.
+                <br>
                 Was ist dir der wichtigste Teil unserer Freundschaft?
                 </p>
             `;
@@ -848,7 +870,7 @@ function oeffneTuerchen(nummer){
                 <br>
                 30.10.<br>
                 Ich denke viel über dich nach. Und je nach Stimmung sind das nicht nur gute Gedanken. Ich liebe dich, ich habe sehr viele Gefühle für dich, die ich mir nicht erklären kann und manchmal wünsche ich mir, dass es sie nicht gibt. <br>
-                <br>
+                ...<br>
                 Wir sind ein sehr gutes Team und ich möchte, dass das für immer so bleibt.<br>
                 <br>
                 31.10.<br>
@@ -873,7 +895,11 @@ function oeffneTuerchen(nummer){
                 „Guten Morgen Zauberfrau!“<br>
                 Ich lege die Tüte auf den Tische, du machst den Herd aus und kommst zu mir.<br>
                 „Hallo Liebe meines Lebens.“<br>
-                Deine Arme schließen sich um mich, „Hast du gut geschlafen?“ Du küsst mich und drückst mich fest an dich. 
+                Deine Arme schließen sich um mich, „Hast du gut geschlafen?“ Du küsst mich und drückst mich fest an dich.<br> 
+                <br>
+                Diese banale Vorstellung macht micht glücklicher, als fast alles, was ich mir vorstellen kann.<br>
+                Ich liebe dich mein Schatz!<br>
+                Und ich freue mich auf ein neues schönes Jahr mit dir und unserer Freundschaft.
                 </p>
             `;
             break;
@@ -1008,8 +1034,8 @@ function oeffneTitel(){
         <h2>Für den wundertollsten Menschen</h2>
         <p>
             Die KI über Zauberfrauen:<br>
-            Der Begriff kann bildlich für eine Frau verwendet werden, die besonders faszinierend, geheimnisvoll oder außergewöhnlich begabt erscheint.<br>
             Beispiele:<br>
+            'Der Begriff kann bildlich für eine Frau verwendet werden, die besonders faszinierend, geheimnisvoll oder außergewöhnlich begabt erscheint.'<br>
             „Die Zauberfrau verwandelte den Frosch in einen Prinzen.“<br>
             <br>
             Bist du dann mein Prinz?
